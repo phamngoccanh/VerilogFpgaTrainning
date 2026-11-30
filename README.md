@@ -1,0 +1,2 @@
+# VerilogFpgaTrainning
+Khóa học verilog
